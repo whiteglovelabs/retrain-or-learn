@@ -48,7 +48,7 @@ p = m.predict(["state=New", "group=56"])   # chance of yes, 0 to 1
 m.learn(["state=New", "group=56"], 1)      # when the answer is known, with the facts as they stood when you asked
 ```
 
-It is logistic regression with a step size of its own for each fact (FTRL-proximal, [McMahan and others, 2013](https://research.google/pubs/ad-click-prediction-a-view-from-the-trenches/)). On the ticket log it answered and learned 87,941 questions in 12 seconds of one core, features included, and held 25,988 facts.
+It is logistic regression with a step size of its own for each fact (FTRL-proximal, [McMahan and others, 2013](https://research.google/pubs/ad-click-prediction-a-view-from-the-trenches/)). On the ticket log it answered and learned 87,941 questions in about 10 seconds of one core, features included, and held 25,988 facts.
 
 ## How it counts
 
